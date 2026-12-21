@@ -32,4 +32,23 @@ flowchart LR
 ```
 
 
+## Acceso web
+```mermaid
+sequenceDiagram
+    participant U as Navegador autorizado
+    participant T as Tailscale Serve
+    participant C as Copyparty
+    participant S as Datos en /srv/cloud
+    U->>T: HTTPS a la dirección privada
+    T->>C: HTTP por loopback
+    C-->>T: Panel de autenticación
+    T-->>U: Entrega por HTTPS
+    U->>T: Solicitud autenticada de archivo
+    T->>C: Reenvío dentro del host
+    C->>S: Lee según permisos
+    S-->>C: Contenido
+    C-->>T: Respuesta del gestor
+    T-->>U: Entrega por HTTPS
+```
 
+Las líneas punteadas representan componentes pendientes. Captura los diagramas renderizados con estos nombres genéricos para evitar publicar datos de red.
