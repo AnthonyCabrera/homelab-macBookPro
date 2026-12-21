@@ -44,4 +44,3 @@ Additional setup notes: [Debian infrastructure history (Spanish)](docs/infraestr
 
   
 
-Only sanitized examples should be published. Screenshots, tokens, personal files, and actual runtime configurations are excluded. See [the privacy policy](SEGURIDAD.md).

@@ -32,15 +32,8 @@ Transformé un **MacBook Pro 2011** en un servidor personal con **Debian 13** pa
 
 Mi objetivo es demostrar **cómo diseño, configuro, verifico y mantengo** un entorno Linux real, incluyendo las decisiones de seguridad, problemas encontrados y limitaciones del hardware.
 
-  
-
-> **Estado de la evidencia:** la documentación de la nube privada recoge pruebas del **27 al 29 de noviembre de 2026**; no representa una auditoría en tiempo real. Suricata está **instalado según mi registro**, pero su ejecución y la generación de alertas siguen **pendientes de validación documentada desde SSH**. No se presentan los siguientes laboratorios como terminados.
-
-  
-
 ## Infraestructura y tecnologías
-
-  
+ 
 
 | Capa | Tecnologías y función |
 
@@ -117,9 +110,6 @@ La aplicación de archivos se mantiene en **loopback** y el acceso web se ofrece
 | 🔎 **Suricata IDS** | Docker Compose, 3 reglas, 3 PCAP sintéticos, scripts y 4 prácticas | **Instalación reportada; alertas reales pendientes de verificar** |
 
 | 🧭 **Wazuh, AD, Greenbone, Cowrie, Azure, forense y Juice Shop** | Carpetas y alcance para futuras etapas | **Planificados; sin despliegue acreditado aquí** |
-
-| 💾 **Respaldo y recuperación** | Estrategia con Restic en un disco independiente | **Pendiente de implementación y prueba de restauración** |
-
   
 
 ### 01 · Nube privada y acceso seguro
@@ -243,18 +233,6 @@ macbook-homelab/
   
 
 Consulta el [roadmap completo](ROADMAP.md).
-
-  
-
-## Seguridad y uso responsable
-
-  
-
-El repositorio contiene **configuraciones de ejemplo, scripts y tráfico sintético**. No debe incluir claves privadas, tokens OAuth, archivos personales, direcciones privadas, registros sensibles ni capturas de la red doméstica. Los laboratorios son para equipos y redes propios o autorizados.
-
-  
-
-[Política de publicación segura](SEGURIDAD.md) · [Guía para publicar en GitHub](GITHUB_UPLOAD.md)
 
   
 
